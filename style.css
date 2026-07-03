@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+h2{
+    color:#0077cc;
+}
+
+ul{
+    list-style:square;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
